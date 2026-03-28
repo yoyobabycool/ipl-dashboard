@@ -1,0 +1,979 @@
+{
+  "h2h": {
+    "No Result": 1,
+    "Royal Challengers Bengaluru": 11,
+    "Sunrisers Hyderabad": 13
+  },
+  "total_matches": 25,
+  "match_scores": [
+    {
+      "date": "2013-04-07",
+      "match_id": 598004,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 1,
+      "runs": 130,
+      "wkts": 8,
+      "balls": 120,
+      "winner": null
+    },
+    {
+      "date": "2013-04-07",
+      "match_id": 598004,
+      "team": "Sunrisers Hyderabad",
+      "innings": 2,
+      "runs": 130,
+      "wkts": 7,
+      "balls": 120,
+      "winner": null
+    },
+    {
+      "date": "2013-04-09",
+      "match_id": 598048,
+      "team": "Sunrisers Hyderabad",
+      "innings": 1,
+      "runs": 161,
+      "wkts": 6,
+      "balls": 120,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2013-04-09",
+      "match_id": 598048,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 2,
+      "runs": 162,
+      "wkts": 3,
+      "balls": 106,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2014-05-04",
+      "match_id": 733977,
+      "team": "Sunrisers Hyderabad",
+      "innings": 1,
+      "runs": 155,
+      "wkts": 6,
+      "balls": 120,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2014-05-04",
+      "match_id": 733977,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 2,
+      "runs": 158,
+      "wkts": 6,
+      "balls": 119,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2014-05-20",
+      "match_id": 734021,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 1,
+      "runs": 160,
+      "wkts": 6,
+      "balls": 120,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2014-05-20",
+      "match_id": 734021,
+      "team": "Sunrisers Hyderabad",
+      "innings": 2,
+      "runs": 161,
+      "wkts": 3,
+      "balls": 118,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2015-04-13",
+      "match_id": 829719,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 1,
+      "runs": 166,
+      "wkts": 10,
+      "balls": 119,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2015-04-13",
+      "match_id": 829719,
+      "team": "Sunrisers Hyderabad",
+      "innings": 2,
+      "runs": 172,
+      "wkts": 2,
+      "balls": 104,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2015-05-15",
+      "match_id": 829807,
+      "team": "Sunrisers Hyderabad",
+      "innings": 1,
+      "runs": 135,
+      "wkts": 3,
+      "balls": 66,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2015-05-15",
+      "match_id": 829807,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 2,
+      "runs": 83,
+      "wkts": 4,
+      "balls": 35,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2016-04-12",
+      "match_id": 980907,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 1,
+      "runs": 227,
+      "wkts": 4,
+      "balls": 120,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2016-04-12",
+      "match_id": 980907,
+      "team": "Sunrisers Hyderabad",
+      "innings": 2,
+      "runs": 182,
+      "wkts": 6,
+      "balls": 120,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2016-04-30",
+      "match_id": 980953,
+      "team": "Sunrisers Hyderabad",
+      "innings": 1,
+      "runs": 194,
+      "wkts": 5,
+      "balls": 120,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2016-04-30",
+      "match_id": 980953,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 2,
+      "runs": 179,
+      "wkts": 6,
+      "balls": 120,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2016-05-29",
+      "match_id": 981019,
+      "team": "Sunrisers Hyderabad",
+      "innings": 1,
+      "runs": 208,
+      "wkts": 7,
+      "balls": 120,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2016-05-29",
+      "match_id": 981019,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 2,
+      "runs": 200,
+      "wkts": 7,
+      "balls": 120,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2017-04-05",
+      "match_id": 1082591,
+      "team": "Sunrisers Hyderabad",
+      "innings": 1,
+      "runs": 207,
+      "wkts": 4,
+      "balls": 120,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2017-04-05",
+      "match_id": 1082591,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 2,
+      "runs": 172,
+      "wkts": 10,
+      "balls": 118,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2018-05-07",
+      "match_id": 1136599,
+      "team": "Sunrisers Hyderabad",
+      "innings": 1,
+      "runs": 146,
+      "wkts": 10,
+      "balls": 120,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2018-05-07",
+      "match_id": 1136599,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 2,
+      "runs": 141,
+      "wkts": 6,
+      "balls": 120,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2018-05-17",
+      "match_id": 1136611,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 1,
+      "runs": 218,
+      "wkts": 6,
+      "balls": 120,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2018-05-17",
+      "match_id": 1136611,
+      "team": "Sunrisers Hyderabad",
+      "innings": 2,
+      "runs": 204,
+      "wkts": 3,
+      "balls": 120,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2019-03-31",
+      "match_id": 1175366,
+      "team": "Sunrisers Hyderabad",
+      "innings": 1,
+      "runs": 231,
+      "wkts": 2,
+      "balls": 120,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2019-03-31",
+      "match_id": 1175366,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 2,
+      "runs": 113,
+      "wkts": 10,
+      "balls": 119,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2019-05-04",
+      "match_id": 1178429,
+      "team": "Sunrisers Hyderabad",
+      "innings": 1,
+      "runs": 175,
+      "wkts": 7,
+      "balls": 120,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2019-05-04",
+      "match_id": 1178429,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 2,
+      "runs": 178,
+      "wkts": 6,
+      "balls": 116,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2020-09-21",
+      "match_id": 1216534,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 1,
+      "runs": 163,
+      "wkts": 5,
+      "balls": 120,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2020-09-21",
+      "match_id": 1216534,
+      "team": "Sunrisers Hyderabad",
+      "innings": 2,
+      "runs": 153,
+      "wkts": 10,
+      "balls": 118,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2020-10-31",
+      "match_id": 1216502,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 1,
+      "runs": 120,
+      "wkts": 7,
+      "balls": 120,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2020-10-31",
+      "match_id": 1216502,
+      "team": "Sunrisers Hyderabad",
+      "innings": 2,
+      "runs": 121,
+      "wkts": 5,
+      "balls": 85,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2020-11-06",
+      "match_id": 1237178,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 1,
+      "runs": 131,
+      "wkts": 7,
+      "balls": 120,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2020-11-06",
+      "match_id": 1237178,
+      "team": "Sunrisers Hyderabad",
+      "innings": 2,
+      "runs": 132,
+      "wkts": 4,
+      "balls": 118,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2021-04-14",
+      "match_id": 1254063,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 1,
+      "runs": 149,
+      "wkts": 8,
+      "balls": 120,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2021-04-14",
+      "match_id": 1254063,
+      "team": "Sunrisers Hyderabad",
+      "innings": 2,
+      "runs": 143,
+      "wkts": 9,
+      "balls": 120,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2021-10-06",
+      "match_id": 1254095,
+      "team": "Sunrisers Hyderabad",
+      "innings": 1,
+      "runs": 141,
+      "wkts": 7,
+      "balls": 120,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2021-10-06",
+      "match_id": 1254095,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 2,
+      "runs": 137,
+      "wkts": 6,
+      "balls": 120,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2022-04-23",
+      "match_id": 1304082,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 1,
+      "runs": 68,
+      "wkts": 10,
+      "balls": 97,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2022-04-23",
+      "match_id": 1304082,
+      "team": "Sunrisers Hyderabad",
+      "innings": 2,
+      "runs": 72,
+      "wkts": 1,
+      "balls": 48,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2022-05-08",
+      "match_id": 1304100,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 1,
+      "runs": 192,
+      "wkts": 3,
+      "balls": 120,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2022-05-08",
+      "match_id": 1304100,
+      "team": "Sunrisers Hyderabad",
+      "innings": 2,
+      "runs": 125,
+      "wkts": 10,
+      "balls": 116,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2023-05-18",
+      "match_id": 1359539,
+      "team": "Sunrisers Hyderabad",
+      "innings": 1,
+      "runs": 186,
+      "wkts": 5,
+      "balls": 120,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2023-05-18",
+      "match_id": 1359539,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 2,
+      "runs": 187,
+      "wkts": 2,
+      "balls": 116,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2024-04-15",
+      "match_id": 1426268,
+      "team": "Sunrisers Hyderabad",
+      "innings": 1,
+      "runs": 287,
+      "wkts": 3,
+      "balls": 120,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2024-04-15",
+      "match_id": 1426268,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 2,
+      "runs": 262,
+      "wkts": 7,
+      "balls": 120,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2024-04-25",
+      "match_id": 1426279,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 1,
+      "runs": 206,
+      "wkts": 7,
+      "balls": 120,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2024-04-25",
+      "match_id": 1426279,
+      "team": "Sunrisers Hyderabad",
+      "innings": 2,
+      "runs": 171,
+      "wkts": 8,
+      "balls": 120,
+      "winner": "Royal Challengers Bengaluru"
+    },
+    {
+      "date": "2025-05-23",
+      "match_id": 1473503,
+      "team": "Sunrisers Hyderabad",
+      "innings": 1,
+      "runs": 231,
+      "wkts": 6,
+      "balls": 120,
+      "winner": "Sunrisers Hyderabad"
+    },
+    {
+      "date": "2025-05-23",
+      "match_id": 1473503,
+      "team": "Royal Challengers Bengaluru",
+      "innings": 2,
+      "runs": 189,
+      "wkts": 10,
+      "balls": 119,
+      "winner": "Sunrisers Hyderabad"
+    }
+  ],
+  "top_runs": [
+    {
+      "name": "V Kohli",
+      "runs": 805,
+      "bf": 567,
+      "matches": 24,
+      "fours": 83,
+      "sixes": 29
+    },
+    {
+      "name": "DA Warner",
+      "runs": 647,
+      "bf": 395,
+      "matches": 13,
+      "fours": 57,
+      "sixes": 33
+    },
+    {
+      "name": "AB de Villiers",
+      "runs": 540,
+      "bf": 348,
+      "matches": 17,
+      "fours": 46,
+      "sixes": 25
+    },
+    {
+      "name": "KS Williamson",
+      "runs": 367,
+      "bf": 275,
+      "matches": 9,
+      "fours": 32,
+      "sixes": 13
+    },
+    {
+      "name": "S Dhawan",
+      "runs": 263,
+      "bf": 234,
+      "matches": 10,
+      "fours": 28,
+      "sixes": 6
+    }
+  ],
+  "top_sixes": [
+    {
+      "name": "DA Warner",
+      "sixes": 33,
+      "runs": 647,
+      "matches": 13
+    },
+    {
+      "name": "V Kohli",
+      "sixes": 29,
+      "runs": 805,
+      "matches": 24
+    },
+    {
+      "name": "AB de Villiers",
+      "sixes": 25,
+      "runs": 540,
+      "matches": 17
+    },
+    {
+      "name": "CH Gayle",
+      "sixes": 17,
+      "runs": 220,
+      "matches": 9
+    },
+    {
+      "name": "H Klaasen",
+      "sixes": 16,
+      "runs": 202,
+      "matches": 4
+    }
+  ],
+  "top_fours": [
+    {
+      "name": "V Kohli",
+      "fours": 83,
+      "runs": 805,
+      "matches": 24
+    },
+    {
+      "name": "DA Warner",
+      "fours": 57,
+      "runs": 647,
+      "matches": 13
+    },
+    {
+      "name": "AB de Villiers",
+      "fours": 46,
+      "runs": 540,
+      "matches": 17
+    },
+    {
+      "name": "KS Williamson",
+      "fours": 32,
+      "runs": 367,
+      "matches": 9
+    },
+    {
+      "name": "S Dhawan",
+      "fours": 28,
+      "runs": 263,
+      "matches": 10
+    }
+  ],
+  "top_sr": [
+    {
+      "name": "KD Karthik",
+      "runs": 135,
+      "bf": 65,
+      "sr": 207.69,
+      "matches": 6
+    },
+    {
+      "name": "H Klaasen",
+      "runs": 202,
+      "bf": 98,
+      "sr": 206.12,
+      "matches": 4
+    },
+    {
+      "name": "TM Head",
+      "runs": 150,
+      "bf": 76,
+      "sr": 197.37,
+      "matches": 4
+    },
+    {
+      "name": "Ishan Kishan",
+      "runs": 94,
+      "bf": 48,
+      "sr": 195.83,
+      "matches": 1
+    },
+    {
+      "name": "PD Salt",
+      "runs": 62,
+      "bf": 32,
+      "sr": 193.75,
+      "matches": 1
+    }
+  ],
+  "top_wickets": [
+    {
+      "name": "B Kumar",
+      "wickets": 19,
+      "matches": 20,
+      "balls": 431,
+      "runs": 618
+    },
+    {
+      "name": "YS Chahal",
+      "wickets": 17,
+      "matches": 16,
+      "balls": 367,
+      "runs": 462
+    },
+    {
+      "name": "T Natarajan",
+      "wickets": 12,
+      "matches": 8,
+      "balls": 186,
+      "runs": 240
+    },
+    {
+      "name": "Rashid Khan",
+      "wickets": 11,
+      "matches": 10,
+      "balls": 240,
+      "runs": 297
+    },
+    {
+      "name": "HV Patel",
+      "wickets": 10,
+      "matches": 11,
+      "balls": 205,
+      "runs": 303
+    }
+  ],
+  "top_dots": [
+    {
+      "name": "B Kumar",
+      "dots": 168,
+      "total_balls": 431,
+      "matches": 20,
+      "dot_pct": 39.0
+    },
+    {
+      "name": "YS Chahal",
+      "dots": 115,
+      "total_balls": 367,
+      "matches": 16,
+      "dot_pct": 31.3
+    },
+    {
+      "name": "Mohammed Siraj",
+      "dots": 101,
+      "total_balls": 222,
+      "matches": 11,
+      "dot_pct": 45.5
+    },
+    {
+      "name": "Rashid Khan",
+      "dots": 93,
+      "total_balls": 240,
+      "matches": 10,
+      "dot_pct": 38.8
+    },
+    {
+      "name": "HV Patel",
+      "dots": 73,
+      "total_balls": 205,
+      "matches": 11,
+      "dot_pct": 35.6
+    }
+  ],
+  "top_economy": [
+    {
+      "name": "M Muralidaran",
+      "economy": 5.58,
+      "balls": 72,
+      "wickets": 2,
+      "matches": 3
+    },
+    {
+      "name": "Mohammad Nabi",
+      "economy": 5.84,
+      "balls": 38,
+      "wickets": 4,
+      "matches": 2
+    },
+    {
+      "name": "Umran Malik",
+      "economy": 5.9,
+      "balls": 60,
+      "wickets": 2,
+      "matches": 3
+    },
+    {
+      "name": "J Suchith",
+      "economy": 6.0,
+      "balls": 42,
+      "wickets": 4,
+      "matches": 2
+    },
+    {
+      "name": "Sandeep Sharma",
+      "economy": 6.55,
+      "balls": 143,
+      "wickets": 7,
+      "matches": 6
+    }
+  ],
+  "top_bowling_figures": [
+    {
+      "name": "PW Hasaranga",
+      "date": "2022-05-08",
+      "match_id": 1304100,
+      "innings": 2,
+      "wickets": 5,
+      "runs": 18,
+      "balls": 24,
+      "against": "Sunrisers Hyderabad"
+    },
+    {
+      "name": "Mohammad Nabi",
+      "date": "2019-03-31",
+      "match_id": 1175366,
+      "innings": 2,
+      "wickets": 4,
+      "runs": 11,
+      "balls": 24,
+      "against": "Royal Challengers Bengaluru"
+    },
+    {
+      "name": "Shahbaz Ahmed",
+      "date": "2021-04-14",
+      "match_id": 1254063,
+      "innings": 2,
+      "wickets": 3,
+      "runs": 7,
+      "balls": 12,
+      "against": "Sunrisers Hyderabad"
+    },
+    {
+      "name": "T Natarajan",
+      "date": "2022-04-23",
+      "match_id": 1304082,
+      "innings": 1,
+      "wickets": 3,
+      "runs": 10,
+      "balls": 18,
+      "against": "Royal Challengers Bengaluru"
+    },
+    {
+      "name": "KV Sharma",
+      "date": "2014-05-04",
+      "match_id": 733977,
+      "innings": 2,
+      "wickets": 3,
+      "runs": 17,
+      "balls": 24,
+      "against": "Royal Challengers Bengaluru"
+    }
+  ],
+  "venues": [
+    {
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "matches": 9
+    },
+    {
+      "venue": "M Chinnaswamy Stadium, Bangalore",
+      "matches": 6
+    },
+    {
+      "venue": "M Chinnaswamy Stadium, Bengaluru",
+      "matches": 2
+    },
+    {
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
+      "matches": 1
+    },
+    {
+      "venue": "Wankhede Stadium, Mumbai",
+      "matches": 1
+    },
+    {
+      "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+      "matches": 1
+    },
+    {
+      "venue": "Sharjah Cricket Stadium",
+      "matches": 1
+    },
+    {
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "matches": 1
+    },
+    {
+      "venue": "Dubai International Cricket Stadium",
+      "matches": 1
+    },
+    {
+      "venue": "Brabourne Stadium, Mumbai",
+      "matches": 1
+    },
+    {
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "matches": 1
+    }
+  ],
+  "season_results": [
+    {
+      "year": 2013,
+      "winner": null,
+      "count": 1
+    },
+    {
+      "year": 2013,
+      "winner": "Royal Challengers Bengaluru",
+      "count": 1
+    },
+    {
+      "year": 2014,
+      "winner": "Royal Challengers Bengaluru",
+      "count": 1
+    },
+    {
+      "year": 2014,
+      "winner": "Sunrisers Hyderabad",
+      "count": 1
+    },
+    {
+      "year": 2015,
+      "winner": "Royal Challengers Bengaluru",
+      "count": 1
+    },
+    {
+      "year": 2015,
+      "winner": "Sunrisers Hyderabad",
+      "count": 1
+    },
+    {
+      "year": 2016,
+      "winner": "Royal Challengers Bengaluru",
+      "count": 1
+    },
+    {
+      "year": 2016,
+      "winner": "Sunrisers Hyderabad",
+      "count": 2
+    },
+    {
+      "year": 2017,
+      "winner": "Sunrisers Hyderabad",
+      "count": 1
+    },
+    {
+      "year": 2018,
+      "winner": "Royal Challengers Bengaluru",
+      "count": 1
+    },
+    {
+      "year": 2018,
+      "winner": "Sunrisers Hyderabad",
+      "count": 1
+    },
+    {
+      "year": 2019,
+      "winner": "Royal Challengers Bengaluru",
+      "count": 1
+    },
+    {
+      "year": 2019,
+      "winner": "Sunrisers Hyderabad",
+      "count": 1
+    },
+    {
+      "year": 2020,
+      "winner": "Royal Challengers Bengaluru",
+      "count": 1
+    },
+    {
+      "year": 2020,
+      "winner": "Sunrisers Hyderabad",
+      "count": 2
+    },
+    {
+      "year": 2021,
+      "winner": "Royal Challengers Bengaluru",
+      "count": 1
+    },
+    {
+      "year": 2021,
+      "winner": "Sunrisers Hyderabad",
+      "count": 1
+    },
+    {
+      "year": 2022,
+      "winner": "Royal Challengers Bengaluru",
+      "count": 1
+    },
+    {
+      "year": 2022,
+      "winner": "Sunrisers Hyderabad",
+      "count": 1
+    },
+    {
+      "year": 2023,
+      "winner": "Royal Challengers Bengaluru",
+      "count": 1
+    },
+    {
+      "year": 2024,
+      "winner": "Royal Challengers Bengaluru",
+      "count": 1
+    },
+    {
+      "year": 2024,
+      "winner": "Sunrisers Hyderabad",
+      "count": 1
+    },
+    {
+      "year": 2025,
+      "winner": "Sunrisers Hyderabad",
+      "count": 1
+    }
+  ]
+}

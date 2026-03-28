@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRH vs RCB — Head to Head Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --srh-primary: #FF822A;
+            --srh-dark: #E85D04;
+            --srh-gradient: linear-gradient(135deg, #FF822A, #E85D04, #DC2F02);
+            --rcb-primary: #E4002B;
+            --rcb-dark: #C5001F;
+            --rcb-gradient: linear-gradient(135deg, #E4002B, #C5001F, #9D0208);
+            --bg-dark: #0a0a0f;
+            --bg-card: #12121a;
+            --bg-card-hover: #1a1a2e;
+            --text-primary: #f0f0f5;
+            --text-secondary: #8888a0;
+            --text-muted: #55556a;
+            --border: #1e1e2e;
+            --gold: #FFD700;
+            --silver: #C0C0C0;
+            --bronze: #CD7F32;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-primary);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Animated background */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: 
+                radial-gradient(ellipse at 20% 20%, rgba(255,130,42,0.06) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 80%, rgba(228,0,43,0.06) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 50%, rgba(255,215,0,0.02) 0%, transparent 60%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* HERO HEADER */
+        .hero {
+            text-align: center;
+            padding: 50px 20px 40px;
+            position: relative;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, rgba(255,130,42,0.15), rgba(228,0,43,0.15));
+            border: 1px solid rgba(255,130,42,0.2);
+            padding: 6px 20px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--srh-primary);
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 56px;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 8px;
+        }
+
+        .hero h1 .srh { 
+            background: var(--srh-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero h1 .vs { 
+            color: var(--text-muted); 
+            font-size: 36px;
+            font-weight: 400;
+            margin: 0 10px;
+        }
+        .hero h1 .rcb { 
+            background: var(--rcb-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-sub {
+            color: var(--text-secondary);
+            font-size: 16px;
+            font-weight: 400;
+            margin-top: 8px;
+        }
+
+        /* H2H CARDS */
+        .h2h-section {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            gap: 24px;
+            align-items: center;
+            margin: 40px 0;
+        }
+
+        .h2h-team {
+            text-align: center;
+            padding: 36px 24px;
+            border-radius: 20px;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+        .h2h-team:hover { transform: translateY(-4px); }
+
+        .h2h-team.srh {
+            background: linear-gradient(145deg, rgba(255,130,42,0.08), rgba(232,93,4,0.04));
+            border: 1px solid rgba(255,130,42,0.15);
+        }
+        .h2h-team.rcb {
+            background: linear-gradient(145deg, rgba(228,0,43,0.08), rgba(197,0,31,0.04));
+            border: 1px solid rgba(228,0,43,0.15);
+        }
+
+        .h2h-team .team-name {
+            font-family: 'Outfit', sans-serif;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .h2h-team.srh .team-name { color: var(--srh-primary); }
+        .h2h-team.rcb .team-name { color: var(--rcb-primary); }
+
+        .h2h-team .win-count {
+            font-family: 'Outfit', sans-serif;
+            font-size: 72px;
+            font-weight: 900;
+            line-height: 1;
+        }
+        .h2h-team.srh .win-count { color: var(--srh-primary); }
+        .h2h-team.rcb .win-count { color: var(--rcb-primary); }
+
+        .h2h-team .win-label {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-top: 4px;
+            font-weight: 500;
+        }
+
+        .h2h-center {
+            text-align: center;
+        }
+        .h2h-center .total-matches {
+            font-size: 48px;
+            font-weight: 800;
+            font-family: 'Outfit', sans-serif;
+            background: linear-gradient(135deg, var(--srh-primary), var(--rcb-primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .h2h-center .total-label {
+            font-size: 13px;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 600;
+        }
+        .h2h-center .no-result {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-top: 8px;
+        }
+
+        /* WIN BAR */
+        .win-bar-container {
+            margin: 0 0 50px;
+            padding: 0 20px;
+        }
+        .win-bar {
+            height: 10px;
+            border-radius: 10px;
+            background: var(--bg-card);
+            display: flex;
+            overflow: hidden;
+            border: 1px solid var(--border);
+        }
+        .win-bar .srh-bar {
+            background: var(--srh-gradient);
+            transition: width 1.5s ease;
+        }
+        .win-bar .nr-bar {
+            background: var(--text-muted);
+        }
+        .win-bar .rcb-bar {
+            background: var(--rcb-gradient);
+            transition: width 1.5s ease;
+        }
+
+        /* SECTION TITLE */
+        .section-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 28px;
+            font-weight: 700;
+            margin: 50px 0 24px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .section-title .icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+        }
+        .section-title .icon.bat { background: linear-gradient(135deg, rgba(255,215,0,0.15), rgba(255,165,0,0.1)); }
+        .section-title .icon.ball { background: linear-gradient(135deg, rgba(0,200,83,0.15), rgba(0,150,60,0.1)); }
+
+        /* STAT CARDS GRID */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 20px;
+        }
+
+        .stat-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 24px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .stat-card:hover {
+            border-color: rgba(255,255,255,0.08);
+            background: var(--bg-card-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 3px;
+            border-radius: 16px 16px 0 0;
+        }
+        .stat-card.batting::before { background: var(--srh-gradient); }
+        .stat-card.bowling::before { background: linear-gradient(90deg, #00C853, #00897B); }
+
+        .stat-card h3 {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .stat-card h3 .emoji { font-size: 18px; }
+
+        /* TABLE INSIDE CARDS */
+        .stat-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .stat-table thead th {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 6px 8px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+        .stat-table thead th:not(:first-child) { text-align: right; }
+        .stat-table tbody td {
+            padding: 10px 8px;
+            font-size: 14px;
+            border-bottom: 1px solid rgba(255,255,255,0.03);
+            font-weight: 400;
+        }
+        .stat-table tbody td:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+        .stat-table tbody tr:last-child td { border-bottom: none; }
+        .stat-table tbody tr { transition: background 0.2s; }
+        .stat-table tbody tr:hover { background: rgba(255,255,255,0.02); }
+
+        .rank {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 24px;
+            height: 24px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            margin-right: 10px;
+        }
+        .rank-1 { background: rgba(255,215,0,0.15); color: var(--gold); }
+        .rank-2 { background: rgba(192,192,192,0.12); color: var(--silver); }
+        .rank-3 { background: rgba(205,127,50,0.12); color: var(--bronze); }
+        .rank-4, .rank-5 { background: rgba(255,255,255,0.04); color: var(--text-muted); }
+
+        .player-name {
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .highlight-val {
+            font-weight: 700;
+            font-size: 15px;
+        }
+        .highlight-val.orange { color: var(--srh-primary); }
+        .highlight-val.green { color: #00C853; }
+
+        /* MATCH HISTORY */
+        .match-timeline {
+            margin: 24px 0;
+        }
+        .match-item {
+            display: grid;
+            grid-template-columns: 100px 1fr 80px 30px 80px 1fr;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 16px;
+            border-radius: 12px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            margin-bottom: 8px;
+            transition: all 0.2s;
+            font-size: 14px;
+        }
+        .match-item:hover {
+            background: var(--bg-card-hover);
+            border-color: rgba(255,255,255,0.06);
+        }
+        .match-date {
+            color: var(--text-secondary);
+            font-size: 13px;
+            font-weight: 500;
+        }
+        .match-team {
+            font-weight: 600;
+            font-size: 13px;
+        }
+        .match-team.srh-text { color: var(--srh-primary); }
+        .match-team.rcb-text { color: var(--rcb-primary); }
+        .match-score {
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+            font-size: 14px;
+            text-align: center;
+        }
+        .match-vs {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .match-winner-badge {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .match-winner-badge.srh-win { background: rgba(255,130,42,0.12); color: var(--srh-primary); }
+        .match-winner-badge.rcb-win { background: rgba(228,0,43,0.12); color: var(--rcb-primary); }
+        .match-winner-badge.nr { background: rgba(128,128,128,0.12); color: var(--text-muted); }
+
+        /* BOWLING FIGURES */
+        .figure-highlight {
+            font-weight: 800;
+            font-size: 16px;
+        }
+
+        /* FOOTER */
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-muted);
+            font-size: 13px;
+            border-top: 1px solid var(--border);
+            margin-top: 60px;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-in {
+            animation: fadeInUp 0.6s ease forwards;
+            opacity: 0;
+        }
+        .animate-in:nth-child(1) { animation-delay: 0.1s; }
+        .animate-in:nth-child(2) { animation-delay: 0.2s; }
+        .animate-in:nth-child(3) { animation-delay: 0.3s; }
+        .animate-in:nth-child(4) { animation-delay: 0.4s; }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .hero h1 { font-size: 36px; }
+            .hero h1 .vs { font-size: 24px; }
+            .h2h-section { grid-template-columns: 1fr; gap: 16px; }
+            .h2h-team .win-count { font-size: 56px; }
+            .stats-grid { grid-template-columns: 1fr; }
+            .match-item { 
+                grid-template-columns: 1fr; 
+                gap: 4px; 
+                text-align: center; 
+            }
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--bg-dark); }
+        ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- HERO -->
+    <div class="hero">
+        <div class="hero-badge">IPL Head to Head • 2013–2025</div>
+        <h1>
+            <span class="srh">SRH</span>
+            <span class="vs">vs</span>
+            <span class="rcb">RCB</span>
+        </h1>
+        <p class="hero-sub">Sunrisers Hyderabad vs Royal Challengers Bengaluru — Complete Rivalry Dashboard</p>
+    </div>
+
+    <!-- H2H OVERVIEW -->
+    <div class="h2h-section">
+        <div class="h2h-team srh animate-in">
+            <div class="team-name">Sunrisers Hyderabad</div>
+            <div class="win-count">14</div>
+            <div class="win-label">Wins</div>
+        </div>
+        <div class="h2h-center animate-in">
+            <div class="total-matches">25</div>
+            <div class="total-label">Total Matches</div>
+
+        </div>
+        <div class="h2h-team rcb animate-in">
+            <div class="team-name">Royal Challengers Bengaluru</div>
+            <div class="win-count">11</div>
+            <div class="win-label">Wins</div>
+        </div>
+    </div>
+
+    <!-- WIN BAR -->
+    <div class="win-bar-container">
+        <div class="win-bar">
+            <div class="srh-bar" style="width: 56%"></div>
+
+            <div class="rcb-bar" style="width: 44%"></div>
+        </div>
+    </div>
+
+    <!-- BATTING STATS -->
+    <div class="section-title">
+        <div class="icon bat">🏏</div>
+        Batting Stats
+    </div>
+    <div class="stats-grid">
+        <!-- Top 5 Run Scorers -->
+        <div class="stat-card batting animate-in">
+            <h3><span class="emoji">🔥</span> Top 5 Run Scorers</h3>
+            <table class="stat-table">
+                <thead><tr><th>#  Player</th><th>Runs</th><th>BF</th><th>Mts</th><th>4s</th><th>6s</th></tr></thead>
+                <tbody>
+                    <tr><td><span class="rank rank-1">1</span><span class="player-name">V Kohli</span></td><td class="highlight-val orange">805</td><td>567</td><td>24</td><td>83</td><td>29</td></tr>
+                    <tr><td><span class="rank rank-2">2</span><span class="player-name">DA Warner</span></td><td class="highlight-val orange">647</td><td>395</td><td>13</td><td>57</td><td>33</td></tr>
+                    <tr><td><span class="rank rank-3">3</span><span class="player-name">AB de Villiers</span></td><td class="highlight-val orange">540</td><td>348</td><td>17</td><td>46</td><td>25</td></tr>
+                    <tr><td><span class="rank rank-4">4</span><span class="player-name">KS Williamson</span></td><td>367</td><td>275</td><td>9</td><td>32</td><td>13</td></tr>
+                    <tr><td><span class="rank rank-5">5</span><span class="player-name">S Dhawan</span></td><td>263</td><td>234</td><td>10</td><td>28</td><td>6</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Top 5 Six Hitters -->
+        <div class="stat-card batting animate-in">
+            <h3><span class="emoji">💥</span> Top 5 Six Hitters</h3>
+            <table class="stat-table">
+                <thead><tr><th>#  Player</th><th>6s</th><th>Runs</th><th>Matches</th></tr></thead>
+                <tbody>
+                    <tr><td><span class="rank rank-1">1</span><span class="player-name">DA Warner</span></td><td class="highlight-val orange">33</td><td>647</td><td>13</td></tr>
+                    <tr><td><span class="rank rank-2">2</span><span class="player-name">V Kohli</span></td><td class="highlight-val orange">29</td><td>805</td><td>24</td></tr>
+                    <tr><td><span class="rank rank-3">3</span><span class="player-name">AB de Villiers</span></td><td class="highlight-val orange">25</td><td>540</td><td>17</td></tr>
+                    <tr><td><span class="rank rank-4">4</span><span class="player-name">CH Gayle</span></td><td>17</td><td>220</td><td>9</td></tr>
+                    <tr><td><span class="rank rank-5">5</span><span class="player-name">H Klaasen</span></td><td>16</td><td>202</td><td>4</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Top 5 Four Hitters -->
+        <div class="stat-card batting animate-in">
+            <h3><span class="emoji">4️⃣</span> Top 5 Four Hitters</h3>
+            <table class="stat-table">
+                <thead><tr><th>#  Player</th><th>4s</th><th>Runs</th><th>Matches</th></tr></thead>
+                <tbody>
+                    <tr><td><span class="rank rank-1">1</span><span class="player-name">V Kohli</span></td><td class="highlight-val orange">83</td><td>805</td><td>24</td></tr>
+                    <tr><td><span class="rank rank-2">2</span><span class="player-name">DA Warner</span></td><td class="highlight-val orange">57</td><td>647</td><td>13</td></tr>
+                    <tr><td><span class="rank rank-3">3</span><span class="player-name">AB de Villiers</span></td><td class="highlight-val orange">46</td><td>540</td><td>17</td></tr>
+                    <tr><td><span class="rank rank-4">4</span><span class="player-name">KS Williamson</span></td><td>32</td><td>367</td><td>9</td></tr>
+                    <tr><td><span class="rank rank-5">5</span><span class="player-name">S Dhawan</span></td><td>28</td><td>263</td><td>10</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Top 5 Strike Rates -->
+        <div class="stat-card batting animate-in">
+            <h3><span class="emoji">⚡</span> Top 5 Strike Rates <span style="font-size:10px;color:var(--text-muted);font-weight:400;text-transform:none;letter-spacing:0">(min 30 balls)</span></h3>
+            <table class="stat-table">
+                <thead><tr><th>#  Player</th><th>SR</th><th>Runs</th><th>BF</th><th>Mts</th></tr></thead>
+                <tbody>
+                    <tr><td><span class="rank rank-1">1</span><span class="player-name">KD Karthik</span></td><td class="highlight-val orange">207.69</td><td>135</td><td>65</td><td>6</td></tr>
+                    <tr><td><span class="rank rank-2">2</span><span class="player-name">H Klaasen</span></td><td class="highlight-val orange">206.12</td><td>202</td><td>98</td><td>4</td></tr>
+                    <tr><td><span class="rank rank-3">3</span><span class="player-name">TM Head</span></td><td class="highlight-val orange">197.37</td><td>150</td><td>76</td><td>4</td></tr>
+                    <tr><td><span class="rank rank-4">4</span><span class="player-name">Ishan Kishan</span></td><td>195.83</td><td>94</td><td>48</td><td>1</td></tr>
+                    <tr><td><span class="rank rank-5">5</span><span class="player-name">PD Salt</span></td><td>193.75</td><td>62</td><td>32</td><td>1</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- BOWLING STATS -->
+    <div class="section-title">
+        <div class="icon ball">🎯</div>
+        Bowling Stats
+    </div>
+    <div class="stats-grid">
+        <!-- Top 5 Wicket Takers -->
+        <div class="stat-card bowling animate-in">
+            <h3><span class="emoji">🎯</span> Top 5 Wicket Takers</h3>
+            <table class="stat-table">
+                <thead><tr><th>#  Player</th><th>Wkts</th><th>Mts</th><th>Balls</th><th>Runs</th></tr></thead>
+                <tbody>
+                    <tr><td><span class="rank rank-1">1</span><span class="player-name">B Kumar</span></td><td class="highlight-val green">19</td><td>20</td><td>431</td><td>618</td></tr>
+                    <tr><td><span class="rank rank-2">2</span><span class="player-name">YS Chahal</span></td><td class="highlight-val green">17</td><td>16</td><td>367</td><td>462</td></tr>
+                    <tr><td><span class="rank rank-3">3</span><span class="player-name">T Natarajan</span></td><td class="highlight-val green">12</td><td>8</td><td>186</td><td>240</td></tr>
+                    <tr><td><span class="rank rank-4">4</span><span class="player-name">Rashid Khan</span></td><td>11</td><td>10</td><td>240</td><td>297</td></tr>
+                    <tr><td><span class="rank rank-5">5</span><span class="player-name">HV Patel</span></td><td>10</td><td>11</td><td>205</td><td>303</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Top 5 Dot Ball Bowlers -->
+        <div class="stat-card bowling animate-in">
+            <h3><span class="emoji">⭕</span> Top 5 Dot Ball Bowlers</h3>
+            <table class="stat-table">
+                <thead><tr><th>#  Player</th><th>Dots</th><th>Balls</th><th>Dot %</th><th>Mts</th></tr></thead>
+                <tbody>
+                    <tr><td><span class="rank rank-1">1</span><span class="player-name">B Kumar</span></td><td class="highlight-val green">168</td><td>431</td><td>39.0%</td><td>20</td></tr>
+                    <tr><td><span class="rank rank-2">2</span><span class="player-name">YS Chahal</span></td><td class="highlight-val green">115</td><td>367</td><td>31.3%</td><td>16</td></tr>
+                    <tr><td><span class="rank rank-3">3</span><span class="player-name">Mohammed Siraj</span></td><td class="highlight-val green">101</td><td>222</td><td>45.5%</td><td>11</td></tr>
+                    <tr><td><span class="rank rank-4">4</span><span class="player-name">Rashid Khan</span></td><td>93</td><td>240</td><td>38.8%</td><td>10</td></tr>
+                    <tr><td><span class="rank rank-5">5</span><span class="player-name">HV Patel</span></td><td>73</td><td>205</td><td>35.6%</td><td>11</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Top 5 Best Economy -->
+        <div class="stat-card bowling animate-in">
+            <h3><span class="emoji">📊</span> Top 5 Best Economy <span style="font-size:10px;color:var(--text-muted);font-weight:400;text-transform:none;letter-spacing:0">(min 6 overs)</span></h3>
+            <table class="stat-table">
+                <thead><tr><th>#  Player</th><th>Econ</th><th>Balls</th><th>Wkts</th><th>Mts</th></tr></thead>
+                <tbody>
+                    <tr><td><span class="rank rank-1">1</span><span class="player-name">M Muralidaran</span></td><td class="highlight-val green">5.58</td><td>72</td><td>2</td><td>3</td></tr>
+                    <tr><td><span class="rank rank-2">2</span><span class="player-name">Mohammad Nabi</span></td><td class="highlight-val green">5.84</td><td>38</td><td>4</td><td>2</td></tr>
+                    <tr><td><span class="rank rank-3">3</span><span class="player-name">Umran Malik</span></td><td class="highlight-val green">5.90</td><td>60</td><td>2</td><td>3</td></tr>
+                    <tr><td><span class="rank rank-4">4</span><span class="player-name">J Suchith</span></td><td>6.00</td><td>42</td><td>4</td><td>2</td></tr>
+                    <tr><td><span class="rank rank-5">5</span><span class="player-name">Sandeep Sharma</span></td><td>6.55</td><td>143</td><td>7</td><td>6</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Top 5 Best Bowling Figures -->
+        <div class="stat-card bowling animate-in">
+            <h3><span class="emoji">🏆</span> Top 5 Best Bowling Figures</h3>
+            <table class="stat-table">
+                <thead><tr><th>#  Player</th><th>Figures</th><th>Overs</th><th>vs</th><th>Date</th></tr></thead>
+                <tbody>
+                    <tr><td><span class="rank rank-1">1</span><span class="player-name">PW Hasaranga</span></td><td class="highlight-val green">5/18</td><td>4.0</td><td style="font-size:12px">SRH</td><td style="font-size:12px">2022-05-08</td></tr>
+                    <tr><td><span class="rank rank-2">2</span><span class="player-name">Mohammad Nabi</span></td><td class="highlight-val green">4/11</td><td>4.0</td><td style="font-size:12px">RCB</td><td style="font-size:12px">2019-03-31</td></tr>
+                    <tr><td><span class="rank rank-3">3</span><span class="player-name">Shahbaz Ahmed</span></td><td class="highlight-val green">3/7</td><td>2.0</td><td style="font-size:12px">SRH</td><td style="font-size:12px">2021-04-14</td></tr>
+                    <tr><td><span class="rank rank-4">4</span><span class="player-name">T Natarajan</span></td><td>3/10</td><td>3.0</td><td style="font-size:12px">RCB</td><td style="font-size:12px">2022-04-23</td></tr>
+                    <tr><td><span class="rank rank-5">5</span><span class="player-name">KV Sharma</span></td><td>3/17</td><td>4.0</td><td style="font-size:12px">RCB</td><td style="font-size:12px">2014-05-04</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- MATCH HISTORY -->
+    <div class="section-title">
+        <div class="icon bat">📋</div>
+        Match History
+    </div>
+    <div class="match-timeline" id="matchTimeline"></div>
+
+    <div class="footer">
+        SRH vs RCB Dashboard • Data from IPL Ball-by-Ball Database (2013–2025) • 25 Matches
+    </div>
+</div>
+
+<script>
+const matchScores = [
+    {date:"2013-04-07", teams:[{team:"RCB",runs:130,wkts:8,balls:120},{team:"SRH",runs:130,wkts:7,balls:120}], winner:"SRH", superOver:true},
+    {date:"2013-04-09", teams:[{team:"SRH",runs:161,wkts:6,balls:120},{team:"RCB",runs:162,wkts:3,balls:106}], winner:"RCB"},
+    {date:"2014-05-04", teams:[{team:"SRH",runs:155,wkts:6,balls:120},{team:"RCB",runs:158,wkts:6,balls:119}], winner:"RCB"},
+    {date:"2014-05-20", teams:[{team:"RCB",runs:160,wkts:6,balls:120},{team:"SRH",runs:161,wkts:3,balls:118}], winner:"SRH"},
+    {date:"2015-04-13", teams:[{team:"RCB",runs:166,wkts:10,balls:119},{team:"SRH",runs:172,wkts:2,balls:104}], winner:"SRH"},
+    {date:"2015-05-15", teams:[{team:"SRH",runs:135,wkts:3,balls:66},{team:"RCB",runs:83,wkts:4,balls:35}], winner:"RCB"},
+    {date:"2016-04-12", teams:[{team:"RCB",runs:227,wkts:4,balls:120},{team:"SRH",runs:182,wkts:6,balls:120}], winner:"RCB"},
+    {date:"2016-04-30", teams:[{team:"SRH",runs:194,wkts:5,balls:120},{team:"RCB",runs:179,wkts:6,balls:120}], winner:"SRH"},
+    {date:"2016-05-29", teams:[{team:"SRH",runs:208,wkts:7,balls:120},{team:"RCB",runs:200,wkts:7,balls:120}], winner:"SRH"},
+    {date:"2017-04-05", teams:[{team:"SRH",runs:207,wkts:4,balls:120},{team:"RCB",runs:172,wkts:10,balls:118}], winner:"SRH"},
+    {date:"2018-05-07", teams:[{team:"SRH",runs:146,wkts:10,balls:120},{team:"RCB",runs:141,wkts:6,balls:120}], winner:"SRH"},
+    {date:"2018-05-17", teams:[{team:"RCB",runs:218,wkts:6,balls:120},{team:"SRH",runs:204,wkts:3,balls:120}], winner:"RCB"},
+    {date:"2019-03-31", teams:[{team:"SRH",runs:231,wkts:2,balls:120},{team:"RCB",runs:113,wkts:10,balls:119}], winner:"SRH"},
+    {date:"2019-05-04", teams:[{team:"SRH",runs:175,wkts:7,balls:120},{team:"RCB",runs:178,wkts:6,balls:116}], winner:"RCB"},
+    {date:"2020-09-21", teams:[{team:"RCB",runs:163,wkts:5,balls:120},{team:"SRH",runs:153,wkts:10,balls:118}], winner:"RCB"},
+    {date:"2020-10-31", teams:[{team:"RCB",runs:120,wkts:7,balls:120},{team:"SRH",runs:121,wkts:5,balls:85}], winner:"SRH"},
+    {date:"2020-11-06", teams:[{team:"RCB",runs:131,wkts:7,balls:120},{team:"SRH",runs:132,wkts:4,balls:118}], winner:"SRH"},
+    {date:"2021-04-14", teams:[{team:"RCB",runs:149,wkts:8,balls:120},{team:"SRH",runs:143,wkts:9,balls:120}], winner:"RCB"},
+    {date:"2021-10-06", teams:[{team:"SRH",runs:141,wkts:7,balls:120},{team:"RCB",runs:137,wkts:6,balls:120}], winner:"SRH"},
+    {date:"2022-04-23", teams:[{team:"RCB",runs:68,wkts:10,balls:97},{team:"SRH",runs:72,wkts:1,balls:48}], winner:"SRH"},
+    {date:"2022-05-08", teams:[{team:"RCB",runs:192,wkts:3,balls:120},{team:"SRH",runs:125,wkts:10,balls:116}], winner:"RCB"},
+    {date:"2023-05-18", teams:[{team:"SRH",runs:186,wkts:5,balls:120},{team:"RCB",runs:187,wkts:2,balls:116}], winner:"RCB"},
+    {date:"2024-04-15", teams:[{team:"SRH",runs:287,wkts:3,balls:120},{team:"RCB",runs:262,wkts:7,balls:120}], winner:"SRH"},
+    {date:"2024-04-25", teams:[{team:"RCB",runs:206,wkts:7,balls:120},{team:"SRH",runs:171,wkts:8,balls:120}], winner:"RCB"},
+    {date:"2025-05-23", teams:[{team:"SRH",runs:231,wkts:6,balls:120},{team:"RCB",runs:189,wkts:10,balls:119}], winner:"SRH"},
+];
+
+function formatOvers(balls) {
+    return Math.floor(balls/6) + '.' + (balls%6);
+}
+
+function formatScore(t) {
+    return `${t.runs}/${t.wkts} (${formatOvers(t.balls)})`;
+}
+
+const timeline = document.getElementById('matchTimeline');
+
+matchScores.forEach((m, idx) => {
+    const t1 = m.teams[0];
+    const t2 = m.teams[1];
+    const winnerClass = m.winner === 'SRH' ? 'srh-win' : m.winner === 'RCB' ? 'rcb-win' : 'nr';
+    const winnerText = m.winner || 'NR';
+    const superOverTag = m.superOver ? ' (Super Over)' : '';
+
+    const div = document.createElement('div');
+    div.className = 'match-item';
+    div.style.animationDelay = (idx * 0.05) + 's';
+    div.innerHTML = `
+        <div class="match-date">${m.date}</div>
+        <div class="match-team ${t1.team === 'SRH' ? 'srh-text' : 'rcb-text'}" style="text-align:right">${t1.team}</div>
+        <div class="match-score">${formatScore(t1)}</div>
+        <div class="match-vs">vs</div>
+        <div class="match-score">${formatScore(t2)}</div>
+        <div style="display:flex;align-items:center;gap:8px">
+            <span class="match-team ${t2.team === 'SRH' ? 'srh-text' : 'rcb-text'}">${t2.team}</span>
+            <span class="match-winner-badge ${winnerClass}">${winnerText} Won${superOverTag}</span>
+        </div>
+    `;
+    timeline.appendChild(div);
+});
+</script>
+
+</body>
+</html>
